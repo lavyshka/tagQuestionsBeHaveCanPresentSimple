@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Весёлые хвостики-вопросы! | Английский для детей</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #ffccd5 0%, #c9f5ff 100%);
+            font-family: 'Comic Neue', cursive;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(255, 107, 107, 0.2);
+            border: 5px dashed #ff6b6b;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header:before {
+            content: "🎉";
+            font-size: 50px;
+            position: absolute;
+            left: 20px;
+            top: 20px;
+        }
+        
+        .header:after {
+            content: "✨";
+            font-size: 50px;
+            position: absolute;
+            right: 20px;
+            top: 20px;
+        }
+        
+        h1 {
+            color: #ff6b6b;
+            font-size: 2.5rem;
+            margin: 0 0 10px 0;
+            text-shadow: 3px 3px 0 #ffd166;
+        }
+        
+        .subtitle {
+            color: #06d6a0;
+            font-size: 1.4rem;
+            margin: 0;
+            font-weight: bold;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 25px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+            border: 4px solid;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .section-be {
+            border-color: #118ab2;
+        }
+        
+        .section-can {
+            border-color: #ff9e6d;
+        }
+        
+        .section-have {
+            border-color: #ffd166;
+        }
+        
+        .section-simple {
+            border-color: #06d6a0;
+        }
+        
+        .section-title {
+            display: flex;
+            align-items: center;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 15px;
+            margin: -25px -25px 20px -25px;
+            font-size: 1.8rem;
+        }
+        
+        .section-be .section-title {
+            background: linear-gradient(to right, #118ab2, #06d6a0);
+        }
+        
+        .section-can .section-title {
+            background: linear-gradient(to right, #ff6b6b, #ff9e6d);
+        }
+        
+        .section-have .section-title {
+            background: linear-gradient(to right, #ffd166, #ffc233);
+        }
+        
+        .section-simple .section-title {
+            background: linear-gradient(to right, #06d6a0, #0cb487);
+        }
+        
+        .section-title img {
+            width: 60px;
+            height: 60px;
+            margin-right: 15px;
+        }
+        
+        .rules-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .rule-card {
+            flex: 1;
+            min-width: 250px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            border-left: 8px solid;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+        
+        .rule-card.be {
+            border-left-color: #118ab2;
+        }
+        
+        .rule-card.can {
+            border-left-color: #ff6b6b;
+        }
+        
+        .rule-card.have {
+            border-left-color: #ffd166;
+        }
+        
+        .rule-card.simple {
+            border-left-color: #06d6a0;
+        }
+        
+        .rule-title {
+            font-size: 1.3rem;
+            color: #073b4c;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+        }
+        
+        .rule-title:before {
+            content: "👉";
+            margin-right: 10px;
+        }
+        
+        .example {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border: 2px dotted;
+            font-size: 1.1rem;
+        }
+        
+        .example.be {
+            border-color: #118ab2;
+        }
+        
+        .example.can {
+            border-color: #ff6b6b;
+        }
+        
+        .example.have {
+            border-color: #ffd166;
+        }
+        
+        .example.simple {
+            border-color: #06d6a0;
+        }
+        
+        .example span {
+            font-weight: bold;
+        }
+        
+        .example.be span {
+            color: #118ab2;
+        }
+        
+        .example.can span {
+            color: #ff6b6b;
+        }
+        
+        .example.have span {
+            color: #ffd166;
+        }
+        
+        .example.simple span {
+            color: #06d6a0;
+        }
+        
+        .exercise {
+            background: #f0f9ff;
+            border-radius: 20px;
+            padding: 25px;
+            margin-top: 25px;
+            border: 3px dashed;
+        }
+        
+        .section-be .exercise {
+            border-color: #118ab2;
+        }
+        
+        .section-can .exercise {
+            border-color: #ff6b6b;
+            background: #fff0f0;
+        }
+        
+        .section-have .exercise {
+            border-color: #ffd166;
+            background: #fffcf0;
+        }
+        
+        .section-simple .exercise {
+            border-color: #06d6a0;
+            background: #f0fff8;
+        }
+        
+        .exercise-title {
+            font-size: 1.5rem;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+        }
+        
+        .section-be .exercise-title {
+            color: #118ab2;
+        }
+        
+        .section-can .exercise-title {
+            color: #ff6b6b;
+        }
+        
+        .section-have .exercise-title {
+            color: #ffd166;
+        }
+        
+        .section-simple .exercise-title {
+            color: #06d6a0;
+        }
+        
+        .exercise-title:before {
+            content: "✏️";
+            margin-right: 10px;
+            font-size: 1.8rem;
+        }
+        
+        .tasks {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .task {
+            flex: 1;
+            min-width: 280px;
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+        }
+        
+        .section-be .task {
+            border: 2px solid #cce7ff;
+        }
+        
+        .section-can .task {
+            border: 2px solid #ffd1d1;
+        }
+        
+        .section-have .task {
+            border: 2px solid #fff3cd;
+        }
+        
+        .section-simple .task {
+            border: 2px solid #d1f7e5;
+        }
+        
+        .task-number {
+            display: inline-block;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 35px;
+            font-size: 1.2rem;
+            margin-right: 10px;
+        }
+        
+        .section-be .task-number {
+            background: #118ab2;
+        }
+        
+        .section-can .task-number {
+            background: #ff6b6b;
+        }
+        
+        .section-have .task-number {
+            background: #ffd166;
+        }
+        
+        .section-simple .task-number {
+            background: #06d6a0;
+        }
+        
+        .task-text {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        input {
+            padding: 12px 15px;
+            border: 3px solid;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            width: 150px;
+            font-family: 'Comic Neue', cursive;
+            background: #fffcf0;
+            transition: all 0.3s;
+        }
+        
+        .section-be input {
+            border-color: #118ab2;
+        }
+        
+        .section-can input {
+            border-color: #ff6b6b;
+        }
+        
+        .section-have input {
+            border-color: #ffd166;
+        }
+        
+        .section-simple input {
+            border-color: #06d6a0;
+        }
+        
+        input:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.2);
+        }
+        
+        input.correct {
+            border-color: #06d6a0;
+            background-color: #e8f8ef;
+            animation: bounce 0.5s;
+        }
+        
+        input.incorrect {
+            border-color: #ff6b6b;
+            background-color: #ffefef;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        
+        .feedback {
+            margin-top: 10px;
+            padding: 10px 15px;
+            border-radius: 10px;
+            font-size: 1rem;
+            display: none;
+        }
+        
+        .correct-feedback {
+            background: #d4edda;
+            color: #155724;
+            border: 2px solid #c3e6cb;
+        }
+        
+        .incorrect-feedback {
+            background: #f8d7da;
+            color: #721c24;
+            border: 2px solid #f5c6cb;
+        }
+        
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        
+        button {
+            padding: 15px 25px;
+            border: none;
+            border-radius: 15px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            font-family: 'Comic Neue', cursive;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .check-button {
+            background: linear-gradient(to right, #06d6a0, #0cb487);
+            color: white;
+            box-shadow: 0 5px 0 #048654;
+        }
+        
+        .check-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 0 #048654;
+        }
+        
+        .check-button:active {
+            transform: translateY(2px);
+            box-shadow: 0 3px 0 #048654;
+        }
+        
+        .check-button:before {
+            content: "✅";
+            margin-right: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .reset-button {
+            background: linear-gradient(to right, #ffd166, #ffc233);
+            color: #333;
+            box-shadow: 0 5px 0 #cc9e00;
+        }
+        
+        .reset-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 0 #cc9e00;
+        }
+        
+        .reset-button:active {
+            transform: translateY(2px);
+            box-shadow: 0 3px 0 #cc9e00;
+        }
+        
+        .reset-button:before {
+            content: "🔄";
+            margin-right: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .results {
+            margin-top: 25px;
+            padding: 20px;
+            border-radius: 15px;
+            font-size: 1.3rem;
+            text-align: center;
+            display: none;
+            animation: popIn 0.5s;
+        }
+        
+        @keyframes popIn {
+            0% { transform: scale(0.8); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        
+        .good-result {
+            background: linear-gradient(to right, #06d6a0, #0cb487);
+            color: white;
+            border: 4px solid #048654;
+        }
+        
+        .average-result {
+            background: linear-gradient(to right, #ffd166, #ffc233);
+            color: #333;
+            border: 4px solid #cc9e00;
+        }
+        
+        .poor-result {
+            background: linear-gradient(to right, #ff6b6b, #ff5252);
+            color: white;
+            border: 4px solid #c44545;
+        }
+        
+        .fun-element {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 1.2rem;
+            color: #118ab2;
+        }
+        
+        .fun-element span {
+            display: inline-block;
+            animation: float 3s infinite ease-in-out;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .animal {
+            font-size: 2rem;
+            margin: 0 10px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            font-size: 1rem;
+        }
+        
+        .stars {
+            font-size: 2rem;
+            color: #ffd166;
+            margin: 10px 0;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+            .task {
+                min-width: 100%;
+            }
+            
+            input {
+                width: 100%;
+                margin-top: 10px;
+            }
+            
+            .buttons {
+                justify-content: center;
+            }
+            
+            button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Весёлые хвостики-вопросы!</h1>
+            <p class="subtitle">Учим английские "tag questions" играя! 🎮</p>
+            <div class="fun-element">
+                <span class="animal">🐶</span>
+                <span class="animal">🐱</span>
+                <span class="animal">🐰</span>
+                <span class="animal">🐼</span>
+                <span class="animal">🐨</span>
+            </div>
+        </div>
+        
+        <!-- Раздел 1: Глагол BE -->
+        <div class="section section-be">
+            <div class="section-title">
+                <span>🎯 Глагол BE (быть, есть, находиться)</span>
+            </div>
+            
+            <div class="fun-element">
+                Просто добавь "хвостик" к предложению! Как у животных 🐕
+            </div>
+            
+            <div class="rules-container">
+                <div class="rule-card be">
+                    <div class="rule-title">Если ДА, то спрашиваем НЕТ</div>
+                    <p>Если в предложении говорим "ДА" (утверждение), то в хвостике спрашиваем "НЕТ" (отрицание).</p>
+                    <div class="example be">She <span>is</span> happy, <span>isn't she</span>? (Она счастлива, не так ли?)</div>
+                    <div class="example be">They <span>are</span> friends, <span>aren't they</span>? (Они друзья, не так ли?)</div>
+                </div>
+                
+                <div class="rule-card be">
+                    <div class="rule-title">Если НЕТ, то спрашиваем ДА</div>
+                    <p>Если в предложении говорим "НЕТ" (отрицание), то в хвостике спрашиваем "ДА" (утверждение).</p>
+                    <div class="example be">He <span>isn't</span> tired, <span>is he</span>? (Он не устал, не так ли?)</div>
+                    <div class="example be">We <span>aren't</span> late, <span>are we</span>? (Мы не опоздали, не так ли?)</div>
+                </div>
+                
+                <div class="rule-card be">
+                    <div class="rule-title">Запоминаем формы!</div>
+                    <p>Каждое слово любит свой "хвостик":</p>
+                    <ul style="margin: 10px 0; padding-left: 20px;">
+                        <li>I am → aren't I? (Особый случай!)</li>
+                        <li>he/she/it is → isn't he/she/it?</li>
+                        <li>we/you/they are → aren't we/you/they?</li>
+                    </ul>
+                    <div class="example be">I <span>am</span> right, <span>aren't I</span>? (Я прав, не так ли?)</div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <div class="exercise-title">Задание 1: Добавь хвостики-вопросы с BE!</div>
+                
+                <div class="tasks">
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">1</span>
+                            She is a teacher, <input type="text" id="q1" data-answer="isn't she">?
+                        </div>
+                        <div class="feedback" id="fb1"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">2</span>
+                            They are not at school, <input type="text" id="q2" data-answer="are they">?
+                        </div>
+                        <div class="feedback" id="fb2"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">3</span>
+                            I am funny, <input type="text" id="q3" data-answer="aren't I">?
+                        </div>
+                        <div class="feedback" id="fb3"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">4</span>
+                            It is sunny today, <input type="text" id="q4" data-answer="isn't it">?
+                        </div>
+                        <div class="feedback" id="fb4"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">5</span>
+                            We are not hungry, <input type="text" id="q5" data-answer="are we">?
+                        </div>
+                        <div class="feedback" id="fb5"></div>
+                    </div>
+                </div>
+                
+                <div class="buttons">
+                    <button class="check-button" onclick="checkExercise(1)">Проверить задание 1</button>
+                    <button class="reset-button" onclick="resetExercise(1)">Начать заново</button>
+                </div>
+                
+                <div class="results" id="results1"></div>
+            </div>
+        </div>
+        
+        <!-- Раздел 2: Глагол CAN -->
+        <div class="section section-can">
+            <div class="section-title">
+                <span>🚀 Глагол CAN (уметь, мочь)</span>
+            </div>
+            
+            <div class="fun-element">
+                Проще простого! Просто "can" или "can't" в хвостике! 🦸‍♂️
+            </div>
+            
+            <div class="rules-container">
+                <div class="rule-card can">
+                    <div class="rule-title">Глагол CAN (уметь)</div>
+                    <p>Просто используем "can" или "can't" в хвостике! Легко!</p>
+                    <div class="example can">She <span>can</span> dance, <span>can't she</span>? (Она умеет танцевать, не так ли?)</div>
+                    <div class="example can">They <span>can't</span> sing, <span>can they</span>? (Они не умеют петь, не так ли?)</div>
+                </div>
+                
+                <div class="rule-card can">
+                    <div class="rule-title">Правило как с BE</div>
+                    <p>Тот же принцип: если ДА - то НЕТ, если НЕТ - то ДА!</p>
+                    <div class="example can">You <span>can</span> swim, <span>can't you</span>? (Ты умеешь плавать, не так ли?)</div>
+                    <div class="example can">He <span>can't</span> drive, <span>can he</span>? (Он не умеет водить, не так ли?)</div>
+                </div>
+                
+                <div class="rule-card can">
+                    <div class="rule-title">Вопросы-хвостики с CAN</div>
+                    <p>Запомни: can't = cannot (сокращение)</p>
+                    <div class="example can">I <span>can</span> help you, <span>can't I</span>? (Я могу помочь, не так ли?)</div>
+                    <div class="example can">We <span>can</span> play, <span>can't we</span>? (Мы можем играть, не так ли?)</div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <div class="exercise-title">Задание 2: Добавь хвостики-вопросы с CAN!</div>
+                
+                <div class="tasks">
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">1</span>
+                            He can swim, <input type="text" id="q6" data-answer="can't he">?
+                        </div>
+                        <div class="feedback" id="fb6"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">2</span>
+                            They can't fly, <input type="text" id="q7" data-answer="can they">?
+                        </div>
+                        <div class="feedback" id="fb7"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">3</span>
+                            She can play piano, <input type="text" id="q8" data-answer="can't she">?
+                        </div>
+                        <div class="feedback" id="fb8"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">4</span>
+                            I can't speak Chinese, <input type="text" id="q9" data-answer="can I">?
+                        </div>
+                        <div class="feedback" id="fb9"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">5</span>
+                            We can go to the park, <input type="text" id="q10" data-answer="can't we">?
+                        </div>
+                        <div class="feedback" id="fb10"></div>
+                    </div>
+                </div>
+                
+                <div class="buttons">
+                    <button class="check-button" onclick="checkExercise(2)">Проверить задание 2</button>
+                    <button class="reset-button" onclick="resetExercise(2)">Начать заново</button>
+                </div>
+                
+                <div class="results" id="results2"></div>
+            </div>
+        </div>
+        
+        <!-- Раздел 3: Глагол HAVE GOT -->
+        <div class="section section-have">
+            <div class="section-title">
+                <span>🎁 Глагол HAVE GOT (иметь)</span>
+            </div>
+            
+            <div class="fun-element">
+                Когда у кого-то что-то есть! 🎁
+            </div>
+            
+            <div class="rules-container">
+                <div class="rule-card have">
+                    <div class="rule-title">HAVE GOT (иметь)</div>
+                    <p>Если используем "have got", то в хвостике "have" или "haven't"!</p>
+                    <div class="example have">He <span>has got</span> a bike, <span>hasn't he</span>? (У него есть велосипед, не так ли?)</div>
+                    <div class="example have">They <span>have got</span> a cat, <span>haven't they</span>? (У них есть кот, не так ли?)</div>
+                </div>
+                
+                <div class="rule-card have">
+                    <div class="rule-title">Просто HAVE (тоже иметь)</div>
+                    <p>Если просто "have", нужен помощник "do/does"!</p>
+                    <div class="example have">She <span>has</span> a brother, <span>doesn't she</span>? (У неё есть брат, не так ли?)</div>
+                    <div class="example have">We <span>have</span> a car, <span>don't we</span>? (У нас есть машина, не так ли?)</div>
+                </div>
+                
+                <div class="rule-card have">
+                    <div class="rule-title">Запомни разницу!</div>
+                    <p>HAVE GOT → хвостик с "have"<br>Просто HAVE → хвостик с "do/does"</p>
+                    <div class="example have">I <span>have got</span> a dog, <span>haven't I</span>? (У меня есть собака, не так ли?)</div>
+                    <div class="example have">You <span>have</span> a phone, <span>don't you</span>? (У тебя есть телефон, не так ли?)</div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <div class="exercise-title">Задание 3: Добавь хвостики-вопросы с HAVE!</div>
+                
+                <div class="tasks">
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">1</span>
+                            She has got a sister, <input type="text" id="q11" data-answer="hasn't she">?
+                        </div>
+                        <div class="feedback" id="fb11"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">2</span>
+                            They have a big house, <input type="text" id="q12" data-answer="don't they">?
+                        </div>
+                        <div class="feedback" id="fb12"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">3</span>
+                            He has got blue eyes, <input type="text" id="q13" data-answer="hasn't he">?
+                        </div>
+                        <div class="feedback" id="fb13"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">4</span>
+                            We have not got time, <input type="text" id="q14" data-answer="have we">?
+                        </div>
+                        <div class="feedback" id="fb14"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">5</span>
+                            I have a new book, <input type="text" id="q15" data-answer="don't I">?
+                        </div>
+                        <div class="feedback" id="fb15"></div>
+                    </div>
+                </div>
+                
+                <div class="buttons">
+                    <button class="check-button" onclick="checkExercise(3)">Проверить задание 3</button>
+                    <button class="reset-button" onclick="resetExercise(3)">Начать заново</button>
+                </div>
+                
+                <div class="results" id="results3"></div>
+            </div>
+        </div>
+        
+        <!-- Раздел 4: Present Simple -->
+        <div class="section section-simple">
+            <div class="section-title">
+                <span>🌟 Present Simple (обычные глаголы)</span>
+            </div>
+            
+            <div class="fun-element">
+                Обычные действия каждый день! 🌟
+            </div>
+            
+            <div class="rules-container">
+                <div class="rule-card simple">
+                    <div class="rule-title">Present Simple (обычные действия)</div>
+                    <p>Для обычных действий нужны помощники "do/does" или "don't/doesn't"!</p>
+                    <div class="example simple">She <span>likes</span> ice cream, <span>doesn't she</span>? (Она любит мороженое, не так ли?)</div>
+                    <div class="example simple">They <span>play</span> football, <span>don't they</span>? (Они играют в футбол, не так ли?)</div>
+                </div>
+                
+                <div class="rule-card simple">
+                    <div class="rule-title">Отрицательные предложения</div>
+                    <p>Если в предложении "don't" или "doesn't", то в хвостике "do" или "does"!</p>
+                    <div class="example simple">He <span>doesn't like</span> vegetables, <span>does he</span>? (Он не любит овощи, не так ли?)</div>
+                    <div class="example simple">We <span>don't watch</span> TV, <span>do we</span>? (Мы не смотрим телевизор, не так ли?)</div>
+                </div>
+                
+                <div class="rule-card simple">
+                    <div class="rule-title">Помощники DO/DOES</div>
+                    <p>Запомни: he/she/it → does, I/you/we/they → do</p>
+                    <div class="example simple">Mary <span>speaks</span> English, <span>doesn't she</span>? (Мэри говорит по-английски, не так ли?)</div>
+                    <div class="example simple">My friends <span>live</span> in London, <span>don't they</span>? (Мои друзья живут в Лондоне, не так ли?)</div>
+                </div>
+            </div>
+            
+            <div class="exercise">
+                <div class="exercise-title">Задание 4: Добавь хвостики-вопросы в Present Simple!</div>
+                
+                <div class="tasks">
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">1</span>
+                            He likes pizza, <input type="text" id="q16" data-answer="doesn't he">?
+                        </div>
+                        <div class="feedback" id="fb16"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">2</span>
+                            They don't play tennis, <input type="text" id="q17" data-answer="do they">?
+                        </div>
+                        <div class="feedback" id="fb17"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">3</span>
+                            She works every day, <input type="text" id="q18" data-answer="doesn't she">?
+                        </div>
+                        <div class="feedback" id="fb18"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">4</span>
+                            I speak Russian, <input type="text" id="q19" data-answer="don't I">?
+                        </div>
+                        <div class="feedback" id="fb19"></div>
+                    </div>
+                    
+                    <div class="task">
+                        <div class="task-text">
+                            <span class="task-number">5</span>
+                            We don't eat meat, <input type="text" id="q20" data-answer="do we">?
+                        </div>
+                        <div class="feedback" id="fb20"></div>
+                    </div>
+                </div>
+                
+                <div class="buttons">
+                    <button class="check-button" onclick="checkExercise(4)">Проверить задание 4</button>
+                    <button class="reset-button" onclick="resetExercise(4)">Начать заново</button>
+                </div>
+                
+                <div class="results" id="results4"></div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="stars">★★★★★</div>
+            <p>Весёлые хвостики-вопросы | Английский для детей A1</p>
+            <p>Запомни: если в предложении ДА - в хвостике НЕТ, и наоборот! 🎯</p>
+        </div>
+    </div>
+
+    <script>
+        function checkExercise(exerciseNum) {
+            let correctCount = 0;
+            let totalQuestions = 5;
+            let startId = (exerciseNum - 1) * 5 + 1;
+            let endId = startId + 4;
+            
+            for (let i = startId; i <= endId; i++) {
+                const input = document.getElementById(`q${i}`);
+                const feedback = document.getElementById(`fb${i}`);
+                const userAnswer = input.value.trim().toLowerCase();
+                const correctAnswer = input.getAttribute('data-answer').toLowerCase();
+                
+                // Очищаем предыдущие стили
+                input.classList.remove('correct', 'incorrect');
+                feedback.classList.remove('correct-feedback', 'incorrect-feedback');
+                feedback.style.display = 'none';
+                
+                if (userAnswer === correctAnswer) {
+                    input.classList.add('correct');
+                    feedback.textContent = "Ура! Правильно! 🎉";
+                    feedback.classList.add('correct-feedback');
+                    feedback.style.display = 'block';
+                    correctCount++;
+                    
+                    // Добавляем весёлый эффект
+                    input.style.animation = 'bounce 0.5s';
+                } else if (userAnswer === '') {
+                    feedback.textContent = "Ой, тут пусто! Напиши ответ ✏️";
+                    feedback.classList.add('incorrect-feedback');
+                    feedback.style.display = 'block';
+                } else {
+                    input.classList.add('incorrect');
+                    feedback.textContent = `Почти! Попробуй ещё раз. Правильно: "${correctAnswer}" 💪`;
+                    feedback.classList.add('incorrect-feedback');
+                    feedback.style.display = 'block';
+                }
+            }
+            
+            // Показываем результаты
+            const resultsDiv = document.getElementById(`results${exerciseNum}`);
+            resultsDiv.style.display = 'block';
+            
+            let resultClass = '';
+            let resultMessage = '';
+            let emoji = '';
+            
+            if (correctCount === totalQuestions) {
+                resultClass = 'good-result';
+                emoji = "🏆🎊🎈";
+                resultMessage = `Супер! Ты справился на ${correctCount} из ${totalQuestions}! ${emoji}`;
+            } else if (correctCount >= 3) {
+                resultClass = 'average-result';
+                emoji = "👍🌟😊";
+                resultMessage = `Хорошо! ${correctCount} из ${totalQuestions} правильных! ${emoji}`;
+            } else {
+                resultClass = 'poor-result';
+                emoji = "💪📚✨";
+                resultMessage = `Попробуй ещё! ${correctCount} из ${totalQuestions}. Ты сможешь! ${emoji}`;
+            }
+            
+            resultsDiv.className = `results ${resultClass}`;
+            resultsDiv.innerHTML = resultMessage;
+            
+            // Добавляем конфетти для отличного результата
+            if (correctCount === totalQuestions) {
+                createConfetti();
+            }
+        }
+        
+        function resetExercise(exerciseNum) {
+            let startId = (exerciseNum - 1) * 5 + 1;
+            let endId = startId + 4;
+            
+            for (let i = startId; i <= endId; i++) {
+                const input = document.getElementById(`q${i}`);
+                const feedback = document.getElementById(`fb${i}`);
+                
+                input.value = '';
+                input.classList.remove('correct', 'incorrect');
+                input.style.animation = '';
+                feedback.style.display = 'none';
+                feedback.classList.remove('correct-feedback', 'incorrect-feedback');
+            }
+            
+            const resultsDiv = document.getElementById(`results${exerciseNum}`);
+            resultsDiv.style.display = 'none';
+        }
+        
+        // Функция для создания конфетти
+        function createConfetti() {
+            const colors = ['#ff6b6b', '#ffd166', '#06d6a0', '#118ab2', '#ff9a76'];
+            const container = document.querySelector('.container');
+            
+            for (let i = 0; i < 50; i++) {
+                const confetti = document.createElement('div');
+                confetti.innerHTML = ['🎉', '✨', '🎊', '🌟', '🥳'][Math.floor(Math.random() * 5)];
+                confetti.style.position = 'absolute';
+                confetti.style.fontSize = Math.random() * 20 + 15 + 'px';
+                confetti.style.left = Math.random() * 100 + '%';
+                confetti.style.top = '-50px';
+                confetti.style.zIndex = '9999';
+                confetti.style.opacity = '0.9';
+                confetti.style.animation = `fall ${Math.random() * 3 + 2}s linear forwards`;
+                
+                document.body.appendChild(confetti);
+                
+                // Удаляем конфетти после анимации
+                setTimeout(() => {
+                    confetti.remove();
+                }, 5000);
+            }
+            
+            // Добавляем стили для анимации
+            if (!document.querySelector('#confetti-styles')) {
+                const style = document.createElement('style');
+                style.id = 'confetti-styles';
+                style.textContent = `
+                    @keyframes fall {
+                        0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+                        100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+        }
+        
+        // Добавляем возможность нажимать Enter для проверки
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Enter') {
+                const activeElement = document.activeElement;
+                if (activeElement.type === 'text') {
+                    const id = activeElement.id;
+                    const exerciseNum = Math.ceil(parseInt(id.replace('q', '')) / 5);
+                    checkExercise(exerciseNum);
+                }
+            }
+        });
+        
+        // Делаем интерактивными животных в заголовке
+        document.querySelectorAll('.animal').forEach(animal => {
+            animal.addEventListener('click', function() {
+                this.style.transform = 'scale(1.5)';
+                this.style.transition = 'transform 0.2s';
+                setTimeout(() => {
+                    this.style.transform = 'scale(1)';
+                }, 200);
+            });
+        });
+        
+        // Анимация при загрузке
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelector('.header').style.animation = 'popIn 0.8s';
+        });
+    </script>
+</body>
+</html>
